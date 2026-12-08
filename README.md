@@ -18,7 +18,6 @@ The mapping between the local directory layout and the public GitHub repositorie
 | **`DeepFake_Dataset`** | [DeepFake__Dataset](https://github.com/Moment-Archive/DeepFake__Dataset.git) | COCO caption-based synthetic image generation pipelines (Make Image) and automatic download utilities for high-resolution real datasets. |
 | **`vit_layer_cnn_deepfake`** | [dinov2_layer_cnn_deepfake](https://github.com/Moment-Archive/dinov2_layer_cnn_deepfake) | DINOv2 ViT layer feature extraction and Explainable AI (XAI) verification analyzing background/foreground bias in deepfake detectors. |
 | **`DeepFake_Prevention`** | [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git) | A collection of face-swap generation frameworks (DiffSwap, SimSwap, facefusion, InstantID) and generation prevention/control mechanisms. |
-| **`recommed_system`** | [Recommend_system](https://github.com/Moment-Archive/Recommend_system.git) | Recommender systems course project: predicting the next track a user plays in a Yambda-50M listening session (data pipeline, shared evaluation module, baseline models). |
 
 ---
 
@@ -64,13 +63,6 @@ The mapping between the local directory layout and the public GitHub repositorie
 * **Key Components:**
   * `Prevention/`: Implementations of open-source face-swap pipelines (ComfyUI, DiffFace, DiffSwap, facefusion, InstantID, SimSwap) and mitigation/prevention research.
   * `GAN/`: Multi-domain translation frameworks (StarGAN) and GAN inversion tools (HyperStyle).
-
-### 7. Music Playlist Continuation (`recommed_system`)
-* **GitHub Repository:** [Recommend_system](https://github.com/Moment-Archive/Recommend_system.git)
-* **Key Components:**
-  * `scripts/01~05`: Yambda-50M download (pinned dataset revision) and construction of answer pairs and evaluation queries from listening sessions.
-  * `scripts/evaluation.py`: Shared evaluation module that compares every model on the same queries and metrics (Recall/NDCG@10, 50).
-  * `scripts/10_baseline1_audio.py`: Baseline that recommends tracks whose audio embedding is closest to the seed track.
 
 ---
 

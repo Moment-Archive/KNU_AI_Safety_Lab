@@ -18,7 +18,6 @@
 | **`DeepFake_Dataset`** | [DeepFake__Dataset](https://github.com/Moment-Archive/DeepFake__Dataset.git) | COCO 캡션 기반 다중 생성기 합성 이미지 파이프라인(Make Image) 및 실제 고화질 데이터셋 자동 다운로드 스크립트 |
 | **`vit_layer_cnn_deepfake`** | [dinov2_layer_cnn_deepfake](https://github.com/Moment-Archive/dinov2_layer_cnn_deepfake) | DINOv2 ViT 레이어 특징 추출 및 XAI(설명 가능한 AI) 기반 배경/전경 편향 분석 및 검증 연구 |
 | **`DeepFake_Prevention`** | [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git) | 페이스 스왑 생성기(DiffSwap, SimSwap, facefusion, InstantID) 및 생성 제어/예방 메커니즘 도구 모음 |
-| **`recommed_system`** | [Recommend_system](https://github.com/Moment-Archive/Recommend_system.git) | 음악 청취 세션(Yambda-50M)에서 시드 곡 다음에 이어 들을 곡을 맞히는 추천시스템 기말 프로젝트 (데이터 파이프라인, 공통 평가 모듈, 기준선 모델) |
 
 ---
 
@@ -64,13 +63,6 @@
 * **주요 구성 요소:**
   * `Prevention/`: ComfyUI, DiffFace, DiffSwap, facefusion, InstantID, SimSwap 등 오픈소스 기반 페이스 스왑 모델 구축 및 이들을 무력화하거나 예방하기 위한 연구 자료 모음.
   * `GAN/`: StarGAN, HyperStyle 등 GAN 기반 조작 도구들 포함.
-
-### 7. Music Playlist Continuation (`recommed_system`)
-* **GitHub Repository:** [Recommend_system](https://github.com/Moment-Archive/Recommend_system.git)
-* **주요 구성 요소:**
-  * `scripts/01~05`: Yambda-50M 다운로드(데이터 버전 고정), 청취 세션에서 정답 쌍과 평가 질의 생성.
-  * `scripts/evaluation.py`: 모든 모델을 같은 질의·같은 지표(Recall·NDCG@10, 50)로 비교하는 공통 평가 모듈.
-  * `scripts/10_baseline1_audio.py`: 시드 곡과 오디오 임베딩이 비슷한 곡을 추천하는 기준선.
 
 ---
 
