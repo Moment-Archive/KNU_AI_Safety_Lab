@@ -17,7 +17,7 @@
 | **`domain_composition`** | [domain_composition_fake_detection](https://github.com/Moment-Archive/domain_composition_fake_detection.git) | 학습 데이터의 도메인 구성이 미지의 가짜 이미지 탐지기 일반화에 미치는 영향 분석 (DINOv3/OpenCLIP 백본 활용) |
 | **`DeepFake_Dataset`** | [DeepFake__Dataset](https://github.com/Moment-Archive/DeepFake__Dataset.git) | COCO 캡션 기반 다중 생성기 합성 이미지 파이프라인(Make Image) 및 실제 고화질 데이터셋 자동 다운로드 스크립트 |
 | **`vit_layer_cnn_deepfake`** | [dinov2_layer_cnn_deepfake](https://github.com/Moment-Archive/dinov2_layer_cnn_deepfake) | DINOv2 ViT 레이어 특징 추출 및 XAI(설명 가능한 AI) 기반 배경/전경 편향 분석 및 검증 연구 |
-| **`DeepFake_Prevention`** | [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git) | 페이스 스왑 생성기(DiffSwap, SimSwap, facefusion, InstantID) 및 생성 제어/예방 메커니즘 도구 모음 |
+| **`DeepFake_Prevention`** | [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git) · [실험 흐름](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/EXPERIMENTS.md) · [재현 가이드](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/REPRODUCE.md) | 페이스 스왑 생성기(DiffSwap, SimSwap, facefusion, InstantID) 및 생성 제어/예방 메커니즘 도구 모음 |
 
 ---
 
@@ -60,6 +60,7 @@
 
 ### 6. DeepFake Generation & Prevention (`DeepFake_Prevention`)
 * **GitHub Repository:** [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git)
+* **실험 기록:** [EXPERIMENTS.md](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/EXPERIMENTS.md) (연구 흐름) · [REPRODUCE.md](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/REPRODUCE.md) (재현 가이드)
 * **주요 구성 요소:**
   * `Prevention/`: ComfyUI, DiffFace, DiffSwap, facefusion, InstantID, SimSwap 등 오픈소스 기반 페이스 스왑 모델 구축 및 이들을 무력화하거나 예방하기 위한 연구 자료 모음.
   * `GAN/`: StarGAN, HyperStyle 등 GAN 기반 조작 도구들 포함.

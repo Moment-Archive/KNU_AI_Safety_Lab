@@ -17,7 +17,7 @@ The mapping between the local directory layout and the public GitHub repositorie
 | **`domain_composition`** | [domain_composition_fake_detection](https://github.com/Moment-Archive/domain_composition_fake_detection.git) | Analysis of how training data domain composition affects detector generalization on unseen fake image generators (utilizing DINOv3 and OpenCLIP backbones). |
 | **`DeepFake_Dataset`** | [DeepFake__Dataset](https://github.com/Moment-Archive/DeepFake__Dataset.git) | COCO caption-based synthetic image generation pipelines (Make Image) and automatic download utilities for high-resolution real datasets. |
 | **`vit_layer_cnn_deepfake`** | [dinov2_layer_cnn_deepfake](https://github.com/Moment-Archive/dinov2_layer_cnn_deepfake) | DINOv2 ViT layer feature extraction and Explainable AI (XAI) verification analyzing background/foreground bias in deepfake detectors. |
-| **`DeepFake_Prevention`** | [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git) | A collection of face-swap generation frameworks (DiffSwap, SimSwap, facefusion, InstantID) and generation prevention/control mechanisms. |
+| **`DeepFake_Prevention`** | [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git) · [EXPERIMENTS](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/EXPERIMENTS.md) · [REPRODUCE](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/REPRODUCE.md) | A collection of face-swap generation frameworks (DiffSwap, SimSwap, facefusion, InstantID) and generation prevention/control mechanisms. |
 
 ---
 
@@ -60,6 +60,7 @@ The mapping between the local directory layout and the public GitHub repositorie
 
 ### 6. DeepFake Generation & Prevention (`DeepFake_Prevention`)
 * **GitHub Repository:** [Deepfake_prevention](https://github.com/Moment-Archive/Deepfake_prevention.git)
+* **Experiment Records:** [EXPERIMENTS.md](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/EXPERIMENTS.md) (research flow) · [REPRODUCE.md](https://github.com/Moment-Archive/Deepfake_prevention/blob/main/REPRODUCE.md) (reproduction guide)
 * **Key Components:**
   * `Prevention/`: Implementations of open-source face-swap pipelines (ComfyUI, DiffFace, DiffSwap, facefusion, InstantID, SimSwap) and mitigation/prevention research.
   * `GAN/`: Multi-domain translation frameworks (StarGAN) and GAN inversion tools (HyperStyle).
